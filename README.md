@@ -25,11 +25,11 @@ Folders (as I add them):
 
 - [x] README and docs sketch  
 - [x] Postgres in Docker  
-- [ ] Spring skeleton  
-- [ ] DB schema + demo data  
-- [ ] Auth (JWT) + roles  
-- [ ] Shifts, menu, tables, orders, reports  
-- [ ] Angular (waiter + owner screens)  
+- [x] Spring skeleton  
+- [x] DB schema + demo data  
+- [x] Auth (JWT) + roles  
+- [x] Shifts, menu, tables, orders, reports  
+- [x] Angular (waiter + owner screens)  
 
 ## Run it locally
 
